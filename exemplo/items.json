@@ -1,0 +1,111 @@
+{
+  "items": [
+    {
+      "name": "Maracatu da Aurora",
+      "type": "performance",
+      "region": "Recife",
+      "instruments": [
+        "alfaia",
+        "gonguê",
+        "caixa"
+      ],
+      "themes": [
+        "carnaval",
+        "ancestralidade"
+      ]
+    },
+    {
+      "name": "Congada do Rosário",
+      "type": "festa",
+      "region": "Minas Gerais",
+      "instruments": [
+        "caixa",
+        "cuíca",
+        "viola"
+      ],
+      "themes": [
+        "fé",
+        "ancestralidade"
+      ]
+    },
+    {
+      "name": "Moda de Viola do Sertão",
+      "type": "canção",
+      "region": "Sertão",
+      "instruments": [
+        "viola"
+      ],
+      "themes": [
+        "terra",
+        "saudade"
+      ]
+    },
+    {
+      "name": "Fandango Caiçara",
+      "type": "dança",
+      "region": "Paraná",
+      "instruments": [
+        "viola",
+        "rabeca",
+        "adufo"
+      ],
+      "themes": [
+        "mar",
+        "festa"
+      ]
+    },
+    {
+      "name": "Carimbó do Rio",
+      "type": "dança",
+      "region": "Pará",
+      "instruments": [
+        "curimbó",
+        "maracas"
+      ],
+      "themes": [
+        "rio",
+        "festa"
+      ]
+    },
+    {
+      "name": "Coco de Roda Antigo",
+      "type": "dança",
+      "region": "Paraíba",
+      "instruments": [
+        "pandeiro",
+        "ganzá"
+      ],
+      "themes": [
+        "terra",
+        "festa"
+      ]
+    },
+    {
+      "name": "Xote da Feira",
+      "type": "canção",
+      "region": "Caruaru",
+      "instruments": [
+        "sanfona",
+        "triângulo",
+        "zabumba"
+      ],
+      "themes": [
+        "feira",
+        "festa"
+      ]
+    },
+    {
+      "name": "Modinha da Varanda",
+      "type": "canção",
+      "region": "Goiás",
+      "instruments": [
+        "viola",
+        "flauta"
+      ],
+      "themes": [
+        "saudade",
+        "amor"
+      ]
+    }
+  ]
+}
