@@ -1,0 +1,7 @@
+*.go linguist-language=Go linguist-detectable=true
+bin/ara1328 linguist-language=Go
+tools/*.py linguist-vendored
+assets/*.svg linguist-vendored
+*.gif binary
+*.png binary
+Makefile text eol=lf
